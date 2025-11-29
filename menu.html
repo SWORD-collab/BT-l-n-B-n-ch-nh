@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee & Chill - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR1XvURta8XML0rSiBq7xsnyjntC_3x0WNQg&s">
+</head>
+
+<body>
+
+    <input type="checkbox" id="darkmode-toggle" class="darkmode-toggle">
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>☕ Coffee & Chill</h1>
+            </div>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Trang chủ</a>
+                <a href="menu.html" class="nav-link active">Menu</a>
+                <a href="about.html" class="nav-link">Giới thiệu</a>
+                <a href="promotion.html" class="nav-link">Khuyến mãi</a>
+                <a href="contact.html" class="nav-link">Liên hệ</a>
+                <a href="recruitment.html" class="nav-link">Tuyển dụng</a>
+                <label for="darkmode-toggle" class="darkmode-btn">🌙</label>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero fade-in">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-title">Chào Mừng Đến Coffee & Chill</h2>
+            <p class="hero-subtitle">Hương Vị Cà Phê – Không Gian Thư Giãn</p>
+            <a href="#menu" class="btn btn-primary">Xem Menu</a>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- ==================== MENU ==================== -->
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2 class="section-title fade-in">Thực Đơn Coffee & Chill</h2>
+
+                <!-- Cà Phê -->
+                <div class="menu-categories fade-in">
+                    <h3 class="category-title">☕ Cà Phê</h3>
+                    <div class="menu-grid">
+
+                        <!-- Espresso -->
+                        <div class="menu-item">
+                            <img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBtDLtp-wcvKHRTyWvUupbGM-2-pv97SP8zg&s">
+                            <div class="menu-info">
+                                <h4>Espresso</h4>
+                                <p class="menu-price">35.000đ</p>
+                                <p class="menu-desc">Cà phê Ý đậm đà</p>
+                                <button class="add-to-cart" data-name="Espresso" data-price="35000">+ Chọn</button>
+                            </div>
+                        </div>
+
+                        <!-- Cappuccino -->
+                        <div class="menu-item">
+                            <img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCJlT037OeT_v74Ek-o1K5uT4IEs5bSIQBJg&s">
+                            <div class="menu-info">
+                                <h4>Cappuccino</h4>
+                                <p class="menu-price">45.000đ</p>
+                                <p class="menu-desc">Cà phê + sữa bọt</p>
+                                <button class="add-to-cart" data-name="Cappuccino" data-price="45000">+ Chọn</button>
+                            </div>
+                        </div>
+
+                        <!-- Latte -->
+                        <div class="menu-item">
+                            <img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCoO656Bf0amzZOS4bR5g6qTLE_RFitWNfiA&s">
+                            <div class="menu-info">
+                                <h4>Latte</h4>
+                                <p class="menu-price">50.000đ</p>
+                                <p class="menu-desc">Sữa mịn – nhẹ nhàng</p>
+                                <button class="add-to-cart" data-name="Latte" data-price="50000">+ Chọn</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-categories fade-in">
+                    <h3 class="category-title">🍵 Trà & Nước Ép</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSotECL8VsqAYyWY5AxLrsSDTEaq3R6mQPw9Q&s"
+                                alt="Trà Đào Cam Sả" loading="lazy">
+                            <div class="menu-info">
+                                <h4>Trà Đào Cam Sả</h4>
+                                <p class="menu-price">45.000đ</p>
+                                <p class="menu-desc">Thanh mát, hương vị nhiệt đới</p>
+                                <button class="add-to-cart" data-name="Trà Đào Cam Sả" data-price="45000">+ Chọn</button>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnYfX1LqIGbTZRgi0Wg0DOXNiXbdL8euuD1g&s"
+                                alt="Nước Ép Cam Tươi" loading="lazy">
+                            <div class="menu-info">
+                                <h4>Nước Ép Cam Tươi</h4>
+                                <p class="menu-price">35.000đ</p>
+                                <p class="menu-desc">100% cam tươi, giàu vitamin C</p>
+                                <button class="add-to-cart" data-name="Nước Ép Cam Tươi" data-price="35000">+ Chọn</button>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://bizweb.dktcdn.net/100/004/714/files/cach-lam-tra-sua-olong-nhai-1-jpeg.jpg?v=1682424915375" alt="Trà olong" loading="lazy">
+                            <div class="menu-info">
+                                <h4>Trà sữa Olong Nhài</h4>
+                                <p class="menu-price">40.000đ</p>
+                                <p class="menu-desc">Sự kết hợp giữa trà ô long đậm đà và hương thơm dịu nhẹ của hoa nhài, cùng vị béo ngậy của sữa</p>
+                                <button class="add-to-cart" data-name="Trà sữa Olong Nhài" data-price="40000">+ Chọn</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-categories fade-in">
+                    <h3 class="category-title">🍰 Bánh Ngọt</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFCg1hAGTJzWBeWI3Pxn2Ly8jJ4Nqw-DGCog&s"
+                                alt="Tiramisu" loading="lazy">
+                            <div class="menu-info">
+                                <h4>Tiramisu</h4>
+                                <p class="menu-price">55.000đ</p>
+                                <p class="menu-desc">Bánh ý truyền thống với hương vị cà phê</p>
+                                <button class="add-to-cart" data-name="Tiramisu" data-price="55000">+ Chọn</button>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlLlBUkWW5xPW3GxiYVtJf4s81R_fc_4vEVg&s"
+                                alt="Croissant" loading="lazy">
+                            <div class="menu-info">
+                                <h4>Croissant Bơ</h4>
+                                <p class="menu-price">35.000đ</p>
+                                <p class="menu-desc">Giòn tan, thơm lừng hương bơ</p>
+                                <button class="add-to-cart" data-name="Croissant bơ" data-price="35000">+ Chọn</button>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPWxgP4dn-gV4il0j9OoGN-8owGyA-ms1Uag&s"
+                                alt="Donut" loading="lazy">
+                            <div class="menu-info">
+                                <h4>Donut</h4>
+                                <p class="menu-price">30.000đ</p>
+                                <p class="menu-desc">Được phủ nhiều loại kem socola và trang trí bằng hạt đường, hạt cốm</p>
+                                <button class="add-to-cart" data-name="Donut" data-price="30000">+ Chọn</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== CART ==================== -->
+        <section class="cart-section fade-in">
+            <div class="container">
+
+                <h2 class="section-title">🛒 Giỏ Hàng Của Bạn</h2>
+
+                <table id="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Món</th>
+                            <th>Số lượng</th>
+                            <th>Giá</th>
+                            <th>Tạm tính</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+
+                <h3 id="total-price">Tổng: 0đ</h3>
+
+                <button id="checkout-btn" class="btn btn-primary">Xuất Hóa Đơn</button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== INVOICE POPUP ==================== -->
+    <div id="invoice-modal" class="invoice-modal">
+        <div class="invoice-box">
+
+            <div class="invoice-header">
+                <h2>☕ Coffee & Chill</h2>
+                <p>HÓA ĐƠN THANH TOÁN</p>
+            </div>
+
+            <div id="invoice-details"></div>
+
+            <button id="pay-btn" class="btn pay-btn">💳 Thanh toán</button>
+            <button id="close-invoice" class="btn">Đóng</button>
+
+        </div>
+    </div>
+    <script src="darkmode.js"></script>
+    <script src="menu.js"></script>
+</body>
+
+</html>
