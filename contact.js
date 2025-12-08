@@ -1,16 +1,13 @@
-// Lấy các phần tử
 const form = document.querySelector(".contact-form form");
 const nameInput = document.getElementById("name");
 const emailInput = document.getElementById("email");
 const messageInput = document.getElementById("message");
 const messageList = document.getElementById("messages");
 
-// Tải tin nhắn từ localStorage khi mở trang
 window.onload = () => {
     loadMessages();
 };
 
-// Lưu tin nhắn vào localStorage
 function saveMessage(name, email, message) {
     const messages = JSON.parse(localStorage.getItem("messages")) || [];
     
@@ -24,7 +21,6 @@ function saveMessage(name, email, message) {
     localStorage.setItem("messages", JSON.stringify(messages));
 }
 
-// Hiển thị danh sách tin nhắn
 function loadMessages() {
     const messages = JSON.parse(localStorage.getItem("messages")) || [];
     messageList.innerHTML = "";
@@ -41,9 +37,8 @@ function loadMessages() {
     });
 }
 
-// Xử lý sự kiện gửi form
 form.addEventListener("submit", function(e) {
-    e.preventDefault(); // không reload trang
+    e.preventDefault(); 
 
     const name = nameInput.value.trim();
     const email = emailInput.value.trim();
@@ -54,14 +49,12 @@ form.addEventListener("submit", function(e) {
         return;
     }
 
-    // Lưu tin nhắn
     saveMessage(name, email, message);
 
-    // Cập nhật danh sách tin nhắn
     loadMessages();
 
-    // Xóa form
     form.reset();
 
     alert("Gửi tin nhắn thành công!");
 });
+
