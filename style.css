@@ -899,8 +899,6 @@ ul {
 .membership-card.hidden {
     display: none;
 }
-
-/* ======================== CART SECTION ======================== */
 .cart-section {
     margin-top: 40px;
     padding: 20px 0;
@@ -962,7 +960,6 @@ ul {
     text-align: right;
 }
 
-/* Nút + Chọn */
 .add-to-cart {
     margin-top: 8px;
     padding: 8px 14px;
@@ -978,12 +975,10 @@ ul {
     background: #533b28;
 }
 
-/* Hiệu ứng thêm món */
 .add-to-cart:active {
     transform: scale(0.9);
 }
 
-/* ======================== INVOICE POPUP ======================== */
 .invoice-modal {
     display: none;
     position: fixed;
@@ -1055,8 +1050,6 @@ ul {
 #close-invoice:hover {
     background: #533b28;
 }
-
-/* Dark Mode Compatibility */
 body.dark-mode #cart-table th {
     background: #3e2e22;
 }
@@ -1188,4 +1181,5 @@ input, textarea {
 input:focus,
 textarea:focus {
     border-color: #b36a36;
+
 }
