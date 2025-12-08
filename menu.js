@@ -4,7 +4,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const cartTable = document.querySelector("#cart-table tbody");
     const totalPriceEl = document.getElementById("total-price");
 
-    /* ================== THÊM MÓN VÀO GIỎ ================== */
     document.querySelectorAll(".add-to-cart").forEach(btn => {
         btn.addEventListener("click", () => {
             const name = btn.dataset.name;
@@ -21,14 +20,11 @@ document.addEventListener("DOMContentLoaded", () => {
             renderCart();
         });
     });
-
-    /* ================== ANIMATION KHI BẤM + CHỌN ================== */
     function animateButton(btn) {
         btn.style.transform = "scale(0.9)";
         setTimeout(() => btn.style.transform = "scale(1)", 150);
     }
 
-    /* ================== HIỂN THỊ GIỎ HÀNG ================== */
     function renderCart() {
         cartTable.innerHTML = "";
         let total = 0;
@@ -61,7 +57,6 @@ document.addEventListener("DOMContentLoaded", () => {
         attachCartEvents();
     }
 
-    /* ================== SỰ KIỆN + / - / XÓA ================== */
     function attachCartEvents() {
         document.querySelectorAll(".qty-btn").forEach(btn => {
             btn.onclick = () => {
@@ -85,7 +80,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    /* ================== XUẤT HÓA ĐƠN ================== */
     document.getElementById("checkout-btn").addEventListener("click", () => {
 
         if (cart.length === 0) {
@@ -115,23 +109,21 @@ document.addEventListener("DOMContentLoaded", () => {
         document.getElementById("invoice-modal").classList.add("active");
     });
 
-    /* ================== ĐÓNG POPUP ================== */
     document.getElementById("close-invoice").addEventListener("click", () => {
         document.getElementById("invoice-modal").classList.remove("active");
     });
 
 });
-/* ================== NÚT THANH TOÁN ================== */
+
 document.getElementById("pay-btn").addEventListener("click", () => {
     alert("Thanh toán thành công! Cảm ơn bạn đã ghé Coffee & Chill ❤️");
 
     cart = [];
     renderCart();
 
-    // Đóng popup hóa đơn
     document.getElementById("invoice-modal").classList.remove("active");
 
-    // (Tuỳ chọn) Cuộn về đầu trang cho khách mới order
     window.scrollTo({ top: 0, behavior: "smooth" });
 });
+
 
